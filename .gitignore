@@ -1,0 +1,39 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# dependencies/build output
+node_modules/
+.next/
+out/
+dist/
+build/
+.cache/
+
+# logs/temp
+*.log
+tmp/
+temp/
+*.tmp
+
+# private/internal material
+internal/
+private/
+admin/
+api/
+supabase/
+*.db
+*.sqlite
+*.pdf

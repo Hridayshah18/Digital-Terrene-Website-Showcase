@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="Commerce Website Systems">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#050505" />
+      <stop offset="0.56" stop-color="#101013" />
+      <stop offset="1" stop-color="#1a0507" />
+    </linearGradient>
+    <radialGradient id="glow" cx="74%" cy="20%" r="56%">
+      <stop offset="0" stop-color="#d9a441" stop-opacity="0.36" />
+      <stop offset="0.42" stop-color="#d9a441" stop-opacity="0.11" />
+      <stop offset="1" stop-color="#d9a441" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      <circle cx="1" cy="1" r="1.2" fill="rgba(237,28,36,0.22)" />
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#000" flood-opacity="0.42"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)" />
+  <rect width="1600" height="1000" fill="url(#grid)" opacity="0.72" />
+  <rect width="1600" height="1000" fill="url(#glow)" />
+  <circle cx="1330" cy="140" r="260" fill="#d9a441" opacity="0.12" />
+  <circle cx="80" cy="910" r="300" fill="#fff8ef" opacity="0.055" />
+  <text x="90" y="110" fill="#ff4d5a" font-size="24" font-weight="950" letter-spacing="7" font-family="Inter, Arial, sans-serif">E-COMMERCE WEBSITES</text>
+  <text x="88" y="190" text-anchor="start" fill="#fff8ef" font-size="70" font-weight="950" letter-spacing="0" font-family="Inter, Arial, sans-serif">Commerce</text>
+<text x="88" y="264" text-anchor="start" fill="#fff8ef" font-size="70" font-weight="950" letter-spacing="0" font-family="Inter, Arial, sans-serif">Website Systems</text>
+  <text x="92" y="353" fill="#b9b3ad" font-size="27" font-weight="650" font-family="Inter, Arial, sans-serif">Jewellery · Apparel · Sports · Food</text>
+  <text x="92" y="396" fill="rgba(255,255,255,0.62)" font-size="22" font-weight="600" font-family="Inter, Arial, sans-serif">Product-led website portfolio</text>
+  
+      
+    <rect x="700" y="140" width="330" height="250" rx="34" fill="rgba(255,255,255,0.075)" stroke="rgba(255,255,255,0.16)" />
+    <circle cx="736" cy="178" r="8" fill="#d9a441" />
+    <circle cx="762" cy="178" r="8" fill="rgba(255,255,255,0.22)" />
+    <circle cx="788" cy="178" r="8" fill="rgba(255,255,255,0.16)" />
+    <text x="734" y="230" fill="#fff8ef" font-size="28" font-weight="900" font-family="Inter, Arial, sans-serif">Jewellery</text>
+    
+      <rect x="734" y="266" width="238" height="16" rx="8" fill="rgba(255,255,255,0.24)" />
+      <text x="734" y="298" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Tribe by Amrapali</text>
+    
+      <rect x="734" y="308" width="220" height="16" rx="8" fill="rgba(255,255,255,0.16)" />
+      <text x="734" y="340" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Amrapali Jewels</text>
+    
+  
+      
+    <rect x="1070" y="140" width="330" height="250" rx="34" fill="rgba(255,255,255,0.075)" stroke="rgba(255,255,255,0.16)" />
+    <circle cx="1106" cy="178" r="8" fill="#ed1c24" />
+    <circle cx="1132" cy="178" r="8" fill="rgba(255,255,255,0.22)" />
+    <circle cx="1158" cy="178" r="8" fill="rgba(255,255,255,0.16)" />
+    <text x="1104" y="230" fill="#fff8ef" font-size="28" font-weight="900" font-family="Inter, Arial, sans-serif">Apparel</text>
+    
+      <rect x="1104" y="266" width="238" height="16" rx="8" fill="rgba(255,255,255,0.24)" />
+      <text x="1104" y="298" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Diwan Saheb</text>
+    
+      <rect x="1104" y="308" width="220" height="16" rx="8" fill="rgba(255,255,255,0.16)" />
+      <text x="1104" y="340" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Stag Lifestyle</text>
+    
+  
+      
+    <rect x="700" y="445" width="330" height="250" rx="34" fill="rgba(255,255,255,0.075)" stroke="rgba(255,255,255,0.16)" />
+    <circle cx="736" cy="483" r="8" fill="#77a8ff" />
+    <circle cx="762" cy="483" r="8" fill="rgba(255,255,255,0.22)" />
+    <circle cx="788" cy="483" r="8" fill="rgba(255,255,255,0.16)" />
+    <text x="734" y="535" fill="#fff8ef" font-size="28" font-weight="900" font-family="Inter, Arial, sans-serif">Sports</text>
+    
+      <rect x="734" y="571" width="238" height="16" rx="8" fill="rgba(255,255,255,0.24)" />
+      <text x="734" y="603" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Stag Lifestyle</text>
+    
+      <rect x="734" y="613" width="220" height="16" rx="8" fill="rgba(255,255,255,0.16)" />
+      <text x="734" y="645" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Storefront flow</text>
+    
+  
+      
+    <rect x="1070" y="445" width="330" height="250" rx="34" fill="rgba(255,255,255,0.075)" stroke="rgba(255,255,255,0.16)" />
+    <circle cx="1106" cy="483" r="8" fill="#77c98b" />
+    <circle cx="1132" cy="483" r="8" fill="rgba(255,255,255,0.22)" />
+    <circle cx="1158" cy="483" r="8" fill="rgba(255,255,255,0.16)" />
+    <text x="1104" y="535" fill="#fff8ef" font-size="28" font-weight="900" font-family="Inter, Arial, sans-serif">Food</text>
+    
+      <rect x="1104" y="571" width="238" height="16" rx="8" fill="rgba(255,255,255,0.24)" />
+      <text x="1104" y="603" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Swiss Gourmessa</text>
+    
+      <rect x="1104" y="613" width="220" height="16" rx="8" fill="rgba(255,255,255,0.16)" />
+      <text x="1104" y="645" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Kiwi Foods</text>
+    
+  
+      
+    <rect x="92" y="565" width="230" height="54" rx="27" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.14)" />
+    <text x="120" y="600" fill="#fff8ef" font-size="22" font-weight="800" font-family="Inter, Arial, sans-serif">Craft &amp; Desire</text>
+  
+      
+    <rect x="345" y="565" width="230" height="54" rx="27" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.14)" />
+    <text x="373" y="600" fill="#fff8ef" font-size="22" font-weight="800" font-family="Inter, Arial, sans-serif">Shrians Jewels</text>
+  
+    
+  <rect x="88" y="874" width="236" height="56" rx="28" fill="#ed1c24" />
+  <text x="120" y="910" fill="#fff" font-size="20" font-weight="900" font-family="Inter, Arial, sans-serif">DIGITAL TERRENE</text>
+  <text x="1180" y="912" fill="rgba(255,255,255,0.46)" font-size="21" font-weight="800" letter-spacing="2" font-family="Inter, Arial, sans-serif">CREATING YOUR BRAND IDENTITY</text>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="#StartupNow">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#050505" />
+      <stop offset="0.56" stop-color="#101013" />
+      <stop offset="1" stop-color="#1a0507" />
+    </linearGradient>
+    <radialGradient id="glow" cx="74%" cy="20%" r="56%">
+      <stop offset="0" stop-color="#ff4d5a" stop-opacity="0.36" />
+      <stop offset="0.42" stop-color="#ff4d5a" stop-opacity="0.11" />
+      <stop offset="1" stop-color="#ff4d5a" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      <circle cx="1" cy="1" r="1.2" fill="rgba(237,28,36,0.22)" />
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#000" flood-opacity="0.42"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)" />
+  <rect width="1600" height="1000" fill="url(#grid)" opacity="0.72" />
+  <rect width="1600" height="1000" fill="url(#glow)" />
+  <circle cx="1330" cy="140" r="260" fill="#ff4d5a" opacity="0.12" />
+  <circle cx="80" cy="910" r="300" fill="#fff8ef" opacity="0.055" />
+  <text x="90" y="110" fill="#ff4d5a" font-size="24" font-weight="950" letter-spacing="7" font-family="Inter, Arial, sans-serif">QUALITY LEAD GENERATION</text>
+  <text x="88" y="190" text-anchor="start" fill="#fff8ef" font-size="70" font-weight="950" letter-spacing="0" font-family="Inter, Arial, sans-serif">#StartupNow</text>
+  <text x="92" y="279" fill="#b9b3ad" font-size="27" font-weight="650" font-family="Inter, Arial, sans-serif">iSEED · Education</text>
+  <text x="92" y="322" fill="rgba(255,255,255,0.62)" font-size="22" font-weight="600" font-family="Inter, Arial, sans-serif">Landing page, email, Facebook, retargeting</text>
+  
+      
+    <rect x="710" y="135" width="330" height="520" rx="34" fill="rgba(255,255,255,0.075)" stroke="rgba(255,255,255,0.16)" />
+    <circle cx="746" cy="173" r="8" fill="#ff4d5a" />
+    <circle cx="772" cy="173" r="8" fill="rgba(255,255,255,0.22)" />
+    <circle cx="798" cy="173" r="8" fill="rgba(255,255,255,0.16)" />
+    <text x="744" y="225" fill="#fff8ef" font-size="28" font-weight="900" font-family="Inter, Arial, sans-serif">Landing Page</text>
+    
+      <rect x="744" y="261" width="238" height="16" rx="8" fill="rgba(255,255,255,0.24)" />
+      <text x="744" y="293" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Hero CTA</text>
+    
+      <rect x="744" y="303" width="220" height="16" rx="8" fill="rgba(255,255,255,0.16)" />
+      <text x="744" y="335" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Program details</text>
+    
+      <rect x="744" y="345" width="202" height="16" rx="8" fill="rgba(255,255,255,0.24)" />
+      <text x="744" y="377" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Lead form</text>
+    
+      <rect x="744" y="387" width="184" height="16" rx="8" fill="rgba(255,255,255,0.16)" />
+      <text x="744" y="419" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Thank-you flow</text>
+    
+  
+      
+    <rect x="1090" y="170" width="330" height="250" rx="34" fill="rgba(255,255,255,0.075)" stroke="rgba(255,255,255,0.16)" />
+    <circle cx="1126" cy="208" r="8" fill="#f4b860" />
+    <circle cx="1152" cy="208" r="8" fill="rgba(255,255,255,0.22)" />
+    <circle cx="1178" cy="208" r="8" fill="rgba(255,255,255,0.16)" />
+    <text x="1124" y="260" fill="#fff8ef" font-size="28" font-weight="900" font-family="Inter, Arial, sans-serif">Email</text>
+    
+      <rect x="1124" y="296" width="238" height="16" rx="8" fill="rgba(255,255,255,0.24)" />
+      <text x="1124" y="328" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Nurture sequence</text>
+    
+      <rect x="1124" y="338" width="220" height="16" rx="8" fill="rgba(255,255,255,0.16)" />
+      <text x="1124" y="370" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Segmented follow-up</text>
+    
+  
+      
+    <rect x="1090" y="465" width="330" height="250" rx="34" fill="rgba(255,255,255,0.075)" stroke="rgba(255,255,255,0.16)" />
+    <circle cx="1126" cy="503" r="8" fill="#8ea7ff" />
+    <circle cx="1152" cy="503" r="8" fill="rgba(255,255,255,0.22)" />
+    <circle cx="1178" cy="503" r="8" fill="rgba(255,255,255,0.16)" />
+    <text x="1124" y="555" fill="#fff8ef" font-size="28" font-weight="900" font-family="Inter, Arial, sans-serif">Retargeting</text>
+    
+      <rect x="1124" y="591" width="238" height="16" rx="8" fill="rgba(255,255,255,0.24)" />
+      <text x="1124" y="623" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Warm audience</text>
+    
+      <rect x="1124" y="633" width="220" height="16" rx="8" fill="rgba(255,255,255,0.16)" />
+      <text x="1124" y="665" fill="#b9b3ad" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif">Conversion push</text>
+    
+  
+      <path d="M 570 520 C 690 450, 650 330, 710 300" fill="none" stroke="#ed1c24" stroke-width="10" stroke-linecap="round" stroke-dasharray="20 22"/>
+      <path d="M 1040 300 C 1100 315, 1050 540, 1090 585" fill="none" stroke="#fff8ef" stroke-width="6" opacity="0.38" stroke-dasharray="16 18"/>
+      
+    <rect x="92" y="540" width="330" height="66" rx="24" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.16)" />
+    <circle cx="126" cy="573" r="8" fill="#ed1c24" />
+    <text x="150" y="581" fill="#fff8ef" font-size="24" font-weight="850" font-family="Inter, Arial, sans-serif">250 qualified leads</text>
+  
+      
+    <rect x="450" y="540" width="260" height="66" rx="24" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.16)" />
+    <circle cx="484" cy="573" r="8" fill="#f4b860" />
+    <text x="508" y="581" fill="#fff8ef" font-size="24" font-weight="850" font-family="Inter, Arial, sans-serif">48 conversions</text>
+  
+    
+  <rect x="88" y="874" width="236" height="56" rx="28" fill="#ed1c24" />
+  <text x="120" y="910" fill="#fff" font-size="20" font-weight="900" font-family="Inter, Arial, sans-serif">DIGITAL TERRENE</text>
+  <text x="1180" y="912" fill="rgba(255,255,255,0.46)" font-size="21" font-weight="800" letter-spacing="2" font-family="Inter, Arial, sans-serif">CREATING YOUR BRAND IDENTITY</text>
+</svg>
